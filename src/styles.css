@@ -1,0 +1,313 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.navbar {
+  background-color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2678bd;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2678bd;
+}
+
+main {
+  min-height: 75vh;
+}
+
+.home-page,
+.content-page {
+  width: 85%;
+  max-width: 950px;
+  margin: 45px auto;
+}
+
+h1 {
+  color: #203b59;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.controls label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+  min-width: 220px;
+}
+
+.unit-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.unit-buttons button {
+  padding: 9px 15px;
+  border: 1px solid #2678bd;
+  background: white;
+  color: #2678bd;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.unit-buttons button.active {
+  background: #2678bd;
+  color: white;
+}
+
+.weather-container {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.main-weather {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.main-weather h2 {
+  color: #203b59;
+  margin-bottom: 8px;
+}
+
+.main-weather p {
+  color: #666;
+}
+
+.main-weather small {
+  color: #999;
+}
+
+.temperature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.temperature span {
+  font-size: 40px;
+}
+
+.temperature h1 {
+  font-size: 55px;
+  margin: 0;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.weather-card {
+  background: #f4f7fa;
+  border-radius: 7px;
+  padding: 18px;
+  text-align: center;
+}
+
+.weather-card span {
+  font-size: 25px;
+}
+
+.weather-card p {
+  color: #777;
+  font-size: 14px;
+}
+
+.weather-card h3 {
+  color: #203b59;
+  margin-bottom: 0;
+}
+
+.message {
+  background: white;
+  padding: 20px;
+  border-radius: 7px;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.content-page {
+  line-height: 1.7;
+}
+
+.content-page h2 {
+  color: #2678bd;
+  margin-top: 25px;
+}
+
+.content-page p,
+.content-page li {
+  color: #555;
+}
+
+.contact-form {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background: #2678bd;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.contact-form button:hover {
+  background: #1c619a;
+}
+
+.success {
+  color: green;
+}
+
+.note {
+  color: #888;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+footer {
+  background: white;
+  border-top: 1px solid #ddd;
+  padding: 18px;
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .home-page,
+  .content-page {
+    width: 90%;
+    margin: 30px auto;
+  }
+
+  .controls {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .weather-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main-weather {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .temperature {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .weather-details {
+    gap: 8px;
+  }
+
+  .weather-card {
+    padding: 12px;
+  }
+
+  .temperature h1 {
+    font-size: 43px;
+  }
+}
